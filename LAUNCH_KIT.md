@@ -34,44 +34,44 @@
 ## 3. 10 Social Media Post Drafts (English + Hindi)
 
 ### Post 1 — Launch Announcement (X / LinkedIn / Instagram)
-- **EN:** Planning a shaadi, bhandara or griha pravesh? Stop guessing "kitna paneer, ghee & LPG lagega." I built **RasoiNaap** — a free, offline, Hindi + English ration estimator with local ₹ mandi rates & a Halwai Parcha Check. No signup. Try it: `[LIVE_LINK]`
-- **HI:** शादी, भंडारा या गृह प्रवेश की प्लानिंग कर रहे हैं? अब "कितना पनीर, घी और गैस लगेगी" का अंदाज़ा लगाना बंद करें। मैंने बनाया है **रसोईनाप** — मुफ़्त, ऑफ़लाइन, हिंदी + अंग्रेज़ी राशन कैलकुलेटर, अपने शहर के ₹ भाव और हलवाई पर्चा जाँच के साथ। बिना साइन-अप। देखें: `[LIVE_LINK]`
+- **EN:** Planning a shaadi, bhandara or griha pravesh? Stop guessing "kitna paneer, ghee & LPG lagega." I built **RasoiNaap** — a free, offline, Hindi + English ration estimator with local ₹ mandi rates & a Halwai Parcha Check. No signup. Try it: https://x1ilee.github.io/rasoinaap/
+- **HI:** शादी, भंडारा या गृह प्रवेश की प्लानिंग कर रहे हैं? अब "कितना पनीर, घी और गैस लगेगी" का अंदाज़ा लगाना बंद करें। मैंने बनाया है **रसोईनाप** — मुफ़्त, ऑफ़लाइन, हिंदी + अंग्रेज़ी राशन कैलकुलेटर, अपने शहर के ₹ भाव और हलवाई पर्चा जाँच के साथ। बिना साइन-अप। देखें: https://x1ilee.github.io/rasoinaap/
 
 ### Post 2 — Problem / Food Waste Hook
-- **EN:** Research estimates 20%–40% of food cooked at big Indian weddings ends up wasted — often 200–300 kg in one wedding. Most of it starts with over-ordering on a handwritten parcha. Check your numbers calmly before buying: `[LIVE_LINK]`
-- **HI:** रिपोर्टों के अनुसार बड़ी भारतीय शादियों में 20%–40% खाना बर्बाद हो जाता है — एक शादी में 200–300 किग्रा तक! शुरुआत ज़्यादातर हाथ से लिखे पर्चे में ओवर-ऑर्डर से होती है। खरीदारी से पहले सही हिसाब जाँचें: `[LIVE_LINK]`
+- **EN:** Research estimates 20%–40% of food cooked at big Indian weddings ends up wasted — often 200–300 kg in one wedding. Most of it starts with over-ordering on a handwritten parcha. Check your numbers calmly before buying: https://x1ilee.github.io/rasoinaap/
+- **HI:** रिपोर्टों के अनुसार बड़ी भारतीय शादियों में 20%–40% खाना बर्बाद हो जाता है — एक शादी में 200–300 किग्रा तक! शुरुआत ज़्यादातर हाथ से लिखे पर्चे में ओवर-ऑर्डर से होती है। खरीदारी से पहले सही हिसाब जाँचें: https://x1ilee.github.io/rasoinaap/
 
 ### Post 3 — Quick Cheat Sheet (100-Guest Bhandara)
-- **EN:** Quick thumb rule for 100 adults (pangat, North Indian veg): ~10.5 kg atta (poori), ~11.5 kg aloo, ~4 kg chana dal, ~3 kg suji + 3.5 kg sugar for halwa, ~1 commercial 19 kg LPG cylinder (+10% buffer). Want custom counts for 60, 250 or 1,000 guests? Free tool: `[LIVE_LINK]`
-- **HI:** 100 बड़ों के भंडारे (पंगत) का आसान हिसाब: ~10.5 किग्रा आटा (पूरी), ~11.5 किग्रा आलू, ~4 किग्रा चना दाल, हलवे के लिए ~3 किग्रा सूजी + 3.5 किग्रा चीनी और ~1 कमर्शियल 19 किग्रा सिलेंडर (+10% बफ़र)। 60, 250 या 1,000 लोगों का हिसाब मुफ़्त निकालें: `[LIVE_LINK]`
+- **EN:** Quick thumb rule for 100 adults (pangat, North Indian veg): ~10.5 kg atta (poori), ~11.5 kg aloo, ~4 kg chana dal, ~3 kg suji + 3.5 kg sugar for halwa, ~1 commercial 19 kg LPG cylinder (+10% buffer). Want custom counts for 60, 250 or 1,000 guests? Free tool: https://x1ilee.github.io/rasoinaap/
+- **HI:** 100 बड़ों के भंडारे (पंगत) का आसान हिसाब: ~10.5 किग्रा आटा (पूरी), ~11.5 किग्रा आलू, ~4 किग्रा चना दाल, हलवे के लिए ~3 किग्रा सूजी + 3.5 किग्रा चीनी और ~1 कमर्शियल 19 किग्रा सिलेंडर (+10% बफ़र)। 60, 250 या 1,000 लोगों का हिसाब मुफ़्त निकालें: https://x1ilee.github.io/rasoinaap/
 
 ### Post 4 — Halwai Parcha Check Spotlight
-- **EN:** Got a halwai parcha quoting 18 kg paneer for 150 guests? Don't argue blindly — compare it calmly against typical kitchen norms, see the ₹ gap at your town's rate, and send one polite WhatsApp question: `[LIVE_LINK]`
-- **HI:** क्या हलवाई के पर्चे में 150 लोगों के लिए 18 किग्रा पनीर लिखा है? बहस करने की जगह सामान्य औसत से तुलना करें, अपने शहर के ₹ भाव से फ़र्क देखें और एक शालीन WhatsApp सवाल भेजें: `[LIVE_LINK]`
+- **EN:** Got a halwai parcha quoting 18 kg paneer for 150 guests? Don't argue blindly — compare it calmly against typical kitchen norms, see the ₹ gap at your town's rate, and send one polite WhatsApp question: https://x1ilee.github.io/rasoinaap/
+- **HI:** क्या हलवाई के पर्चे में 150 लोगों के लिए 18 किग्रा पनीर लिखा है? बहस करने की जगह सामान्य औसत से तुलना करें, अपने शहर के ₹ भाव से फ़र्क देखें और एक शालीन WhatsApp सवाल भेजें: https://x1ilee.github.io/rasoinaap/
 
 ### Post 5 — Jain & Season Aware
-- **EN:** Two real Indian details Western calculators always miss: (1) Summer needs ~30% more water & raita; winter needs more halwa & chai. (2) One tap removes pyaz & lahsun for Jain pujas & bhandaras. Built right into RasoiNaap: `[LIVE_LINK]`
-- **HI:** दो भारतीय बातें जो विदेशी ऐप्स भूल जाते हैं: (1) गर्मी में पानी और रायता ज़्यादा लगता है, सर्दी में हलवा और चाय। (2) एक बटन से जैन पूजा/भंडारे के लिए प्याज़ और लहसुन हट जाता है। रसोईनाप में पहले से शामिल: `[LIVE_LINK]`
+- **EN:** Two real Indian details Western calculators always miss: (1) Summer needs ~30% more water & raita; winter needs more halwa & chai. (2) One tap removes pyaz & lahsun for Jain pujas & bhandaras. Built right into RasoiNaap: https://x1ilee.github.io/rasoinaap/
+- **HI:** दो भारतीय बातें जो विदेशी ऐप्स भूल जाते हैं: (1) गर्मी में पानी और रायता ज़्यादा लगता है, सर्दी में हलवा और चाय। (2) एक बटन से जैन पूजा/भंडारे के लिए प्याज़ और लहसुन हट जाता है। रसोईनाप में पहले से शामिल: https://x1ilee.github.io/rasoinaap/
 
 ### Post 6 — Tier 2/3 Mandi Rates
-- **EN:** Paneer isn't ₹460/kg everywhere. Edit local ₹ rates once (Jaipur, Patna, Lucknow, Indore, small towns) and every future parcha & halwai check calculates in real local rupees — saved privately on your phone: `[LIVE_LINK]`
-- **HI:** हर शहर में पनीर ₹460/किग्रा नहीं मिलता। जयपुर, पटना, लखनऊ, इंदौर या अपने कस्बे के मंडी भाव एक बार बदलें — हर पर्चा और हलवाई जाँच आपके असली भाव में बनेगा। सब कुछ आपके फ़ोन में ही सुरक्षित: `[LIVE_LINK]`
+- **EN:** Paneer isn't ₹460/kg everywhere. Edit local ₹ rates once (Jaipur, Patna, Lucknow, Indore, small towns) and every future parcha & halwai check calculates in real local rupees — saved privately on your phone: https://x1ilee.github.io/rasoinaap/
+- **HI:** हर शहर में पनीर ₹460/किग्रा नहीं मिलता। जयपुर, पटना, लखनऊ, इंदौर या अपने कस्बे के मंडी भाव एक बार बदलें — हर पर्चा और हलवाई जाँच आपके असली भाव में बनेगा। सब कुछ आपके फ़ोन में ही सुरक्षित: https://x1ilee.github.io/rasoinaap/
 
 ### Post 7 — Multi-Dish Smart Balancing
-- **EN:** Pick 3 sabzis (Paneer + Mix Veg + Aloo Gobhi) and guests don't eat 3 full bowls each! Basic calculators multiply everything by 3× and burn your budget. RasoiNaap balances portions across courses automatically: `[LIVE_LINK]`
-- **HI:** अगर मेनू में 3 सब्ज़ियाँ हैं (पनीर + मिक्स वेज + आलू गोभी), तो हर मेहमान तीनों की पूरी-पूरी कटोरी नहीं खाता! आम कैलकुलेटर राशन तिगुना कर देते हैं। रसोईनाप मात्रा अपने आप संतुलित करता है: `[LIVE_LINK]`
+- **EN:** Pick 3 sabzis (Paneer + Mix Veg + Aloo Gobhi) and guests don't eat 3 full bowls each! Basic calculators multiply everything by 3× and burn your budget. RasoiNaap balances portions across courses automatically: https://x1ilee.github.io/rasoinaap/
+- **HI:** अगर मेनू में 3 सब्ज़ियाँ हैं (पनीर + मिक्स वेज + आलू गोभी), तो हर मेहमान तीनों की पूरी-पूरी कटोरी नहीं खाता! आम कैलकुलेटर राशन तिगुना कर देते हैं। रसोईनाप मात्रा अपने आप संतुलित करता है: https://x1ilee.github.io/rasoinaap/
 
 ### Post 8 — Mandir / Society Committee Angle
-- **EN:** Organising Navratri, Ganesh Utsav, Langar or Colony Bhandara? Save your template on your phone, tick off items as you buy at the mandi, and print a clean A4 parcha for the committee. Zero signup, works offline: `[LIVE_LINK]`
-- **HI:** नवरात्रि, गणेश उत्सव, लंगर या कॉलोनी भंडारा कर रहे हैं? मेनू फ़ोन में सेव करें, मंडी में खरीदते समय टिक लगाते जाएं और कमिटी के लिए साफ़ A4 पर्चा प्रिंट करें। बिना साइन-अप, बिना इंटरनेट भी चले: `[LIVE_LINK]`
+- **EN:** Organising Navratri, Ganesh Utsav, Langar or Colony Bhandara? Save your template on your phone, tick off items as you buy at the mandi, and print a clean A4 parcha for the committee. Zero signup, works offline: https://x1ilee.github.io/rasoinaap/
+- **HI:** नवरात्रि, गणेश उत्सव, लंगर या कॉलोनी भंडारा कर रहे हैं? मेनू फ़ोन में सेव करें, मंडी में खरीदते समय टिक लगाते जाएं और कमिटी के लिए साफ़ A4 पर्चा प्रिंट करें। बिना साइन-अप, बिना इंटरनेट भी चले: https://x1ilee.github.io/rasoinaap/
 
 ### Post 9 — Privacy / Zero Spam Angle
-- **EN:** Tired of apps demanding phone OTPs, contacts & Aadhaar just to use a calculator? RasoiNaap asks for ZERO login, stores everything locally on your phone, has zero ads, and lets you wipe your data in one tap: `[LIVE_LINK]`
-- **HI:** सिर्फ़ कैलकुलेटर चलाने के लिए OTP, कॉन्टैक्ट और आधार माँगने वाले ऐप्स से परेशान हैं? रसोईनाप में न लॉगिन, न विज्ञापन, न कोई ट्रैकर — डेटा सिर्फ़ आपके फ़ोन में रहता है और एक टैप में हट जाता है: `[LIVE_LINK]`
+- **EN:** Tired of apps demanding phone OTPs, contacts & Aadhaar just to use a calculator? RasoiNaap asks for ZERO login, stores everything locally on your phone, has zero ads, and lets you wipe your data in one tap: https://x1ilee.github.io/rasoinaap/
+- **HI:** सिर्फ़ कैलकुलेटर चलाने के लिए OTP, कॉन्टैक्ट और आधार माँगने वाले ऐप्स से परेशान हैं? रसोईनाप में न लॉगिन, न विज्ञापन, न कोई ट्रैकर — डेटा सिर्फ़ आपके फ़ोन में रहता है और एक टैप में हट जाता है: https://x1ilee.github.io/rasoinaap/
 
 ### Post 10 — Feedback Call (Regional Menus)
-- **EN:** Right now RasoiNaap covers North Indian wedding, bhandara & puja menus. Which regional menu should we add next? South Indian (Idli/Sambar/Payasam), Gujarati, Rajasthani, Bengali, or Non-Veg? Tell us inside the app (demo feedback): `[LIVE_LINK]`
-- **HI:** अभी रसोईनाप में उत्तर भारतीय शादी, भंडारा और पूजा के मेनू हैं। अगला मेनू कौन सा जोड़ें? साउथ इंडियन, गुजराती, राजस्थानी, बंगाली या नॉन-वेज? ऐप में सुझाव दें: `[LIVE_LINK]`
+- **EN:** Right now RasoiNaap covers North Indian wedding, bhandara & puja menus. Which regional menu should we add next? South Indian (Idli/Sambar/Payasam), Gujarati, Rajasthani, Bengali, or Non-Veg? Tell us inside the app (demo feedback): https://x1ilee.github.io/rasoinaap/
+- **HI:** अभी रसोईनाप में उत्तर भारतीय शादी, भंडारा और पूजा के मेनू हैं। अगला मेनू कौन सा जोड़ें? साउथ इंडियन, गुजराती, राजस्थानी, बंगाली या नॉन-वेज? ऐप में सुझाव दें: https://x1ilee.github.io/rasoinaap/
 
 ---
 
@@ -84,7 +84,7 @@
 > ✅ Edit your town's local ₹ mandi rates
 > ✅ **Halwai Parcha Check** to spot extra over-ordering calmly
 > ✅ 1-tap WhatsApp shopping list & A4 print
-> Try it here: `[LIVE_LINK]`
+> Try it here: https://x1ilee.github.io/rasoinaap/
 
 ### Hindi
 > घर में **शादी, भंडारा, गृह प्रवेश या जन्मदिन** है?
@@ -93,7 +93,7 @@
 > ✅ अपने शहर के स्थानीय ₹ मंडी भाव डालें
 > ✅ **हलवाई पर्चा जाँच** — ज़्यादा लिखे सामान को शांति से पकड़ें
 > ✅ 1 टैप में WhatsApp लिस्ट और प्रिंट पर्चा
-> यहाँ खोलें: `[LIVE_LINK]`
+> यहाँ खोलें: https://x1ilee.github.io/rasoinaap/
 
 ---
 

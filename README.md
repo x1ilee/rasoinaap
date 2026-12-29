@@ -1,5 +1,8 @@
 # RasoiNaap (रसोईनाप)
 
+**Live Demo:** https://x1ilee.github.io/rasoinaap/  
+**Source Code:** https://github.com/x1ilee/rasoinaap
+
 > **Stop over-ordering for shaadi, bhandara & pujas.**  
 > Turn your guest count and Indian menu into an exact kirana, sabzi, dairy, LPG cylinder & disposable shopping list — with editable local ₹ mandi rates, a **Halwai Parcha Check**, Hindi + English toggle, WhatsApp sharing, and offline PWA support.
 
