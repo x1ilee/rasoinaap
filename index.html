@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>RasoiNaap — Bhandara &amp; Shaadi Ration Estimator (रसोईनाप)</title>
+  <meta name="description" content="Free offline Hindi + English ration calculator and Halwai Parcha checker for Indian weddings, bhandaras, pujas and family events. Editable mandi ₹ rates and WhatsApp shopping list." />
+  <meta name="theme-color" content="#9A3412" />
+  <meta property="og:title" content="RasoiNaap — Stop Over-Ordering for Shaadi &amp; Bhandara" />
+  <meta property="og:description" content="Calculate exact kirana, sabzi, paneer, ghee, LPG cylinders &amp; pattal counts with local ₹ rates and check your halwai parcha. Free, offline, Hindi + English." />
+  <meta property="og:type" content="website" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <header class="topbar no-print" role="banner">
+    <button type="button" class="brand-btn" id="brand-home-btn" aria-label="RasoiNaap Home">
+      <img src="./icons/icon.svg" alt="" width="30" height="30" />
+      <span class="brand-text" id="brand-label">RasoiNaap</span>
+    </button>
+
+    <nav class="desktop-nav" aria-label="Primary">
+      <a href="#home" data-nav="home">Home</a>
+      <a href="#plan" data-nav="plan">Plan</a>
+      <a href="#check" data-nav="check">Check</a>
+      <a href="#rates" data-nav="rates">Rates</a>
+      <a href="#saved" data-nav="saved">Saved</a>
+      <a href="#pricing" data-nav="pricing">Pricing</a>
+      <a href="#feedback" data-nav="feedback">Feedback</a>
+    </nav>
+
+    <div class="topbar-actions">
+      <button type="button" class="install-chip" id="install-btn" hidden>Install App</button>
+      <div class="lang-toggle" role="group" aria-label="Language switcher">
+        <button type="button" id="lang-en" aria-pressed="true">EN</button>
+        <button type="button" id="lang-hi" aria-pressed="false">हिं</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <!-- Views are rendered cleanly by js/app.js -->
+    <section id="view-home" class="view active" aria-label="Home"></section>
+    <section id="view-plan" class="view" aria-label="Event Ration Planner"></section>
+    <section id="view-check" class="view" aria-label="Halwai Parcha Check"></section>
+    <section id="view-rates" class="view" aria-label="Local Mandi Rates"></section>
+    <section id="view-saved" class="view" aria-label="Saved Events"></section>
+    <section id="view-pricing" class="view" aria-label="Pricing"></section>
+    <section id="view-feedback" class="view" aria-label="Feedback and Waitlist"></section>
+    <section id="view-privacy" class="view" aria-label="Privacy Policy Draft"></section>
+    <section id="view-terms" class="view" aria-label="Terms of Use Draft"></section>
+
+    <footer class="site-footer no-print" id="site-footer"></footer>
+  </main>
+
+  <nav class="bottom-nav no-print" aria-label="Mobile navigation" id="bottom-nav"></nav>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div style="padding:20px;max-width:600px;margin:20px auto;border:2px solid #9A3412;border-radius:12px;background:#FFF7ED;">
+      <h1>RasoiNaap (रसोईनाप)</h1>
+      <p>Please enable JavaScript to use the interactive ration estimator, Hindi/English toggle, and Halwai Parcha Check. Everything runs locally on your phone with zero signup.</p>
+    </div>
+  </noscript>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

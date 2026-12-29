@@ -1,0 +1,33 @@
+{
+  "name": "RasoiNaap — Bhandara & Shaadi Ration Estimator",
+  "short_name": "RasoiNaap",
+  "description": "Free offline Hindi + English ration calculator and Halwai Parcha checker for Indian weddings, bhandaras, pujas and family events.",
+  "start_url": "./#plan",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#9A3412",
+  "background_color": "#FFFBF5",
+  "lang": "en-IN",
+  "categories": ["food", "utilities", "lifestyle"],
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
